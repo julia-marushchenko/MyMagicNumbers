@@ -11,7 +11,7 @@ public class Main {
         // Printing int number to console
         System.out.println(168);
 
-        // Printing number how literal
+        // Printing number as a literal
         System.out.println("" + 1 + 6 + 8);
 
         // Printing result of +
